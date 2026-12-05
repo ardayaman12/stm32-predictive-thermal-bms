@@ -1,7 +1,0 @@
-../Core/Src/bms_link.c:35:13:bms_link_arm_rx	1
-../Core/Src/bms_link.c:40:6:bms_link_init	1
-../Core/Src/bms_link.c:61:6:bms_link_reset_rx	1
-../Core/Src/bms_link.c:75:6:bms_link_check_rx	2
-../Core/Src/bms_link.c:87:6:bms_link_send	15
-../Core/Src/bms_link.c:174:6:HAL_UART_RxCpltCallback	12
-../Core/Src/bms_link.c:260:6:HAL_UART_ErrorCallback	2

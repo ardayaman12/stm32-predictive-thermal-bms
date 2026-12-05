@@ -1,4 +1,0 @@
-../Core/Src/thermal.c:5:16:therm_sim_safe	4
-../Core/Src/thermal.c:41:6:therm_init	2
-../Core/Src/thermal.c:52:6:therm_observer_step	2
-../Core/Src/thermal.c:69:7:therm_sop_current	8
