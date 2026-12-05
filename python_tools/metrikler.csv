@@ -1,0 +1,3 @@
+mode,duration_s,cutoff_duration_s,cutoff_count,energy_J,max_Tc_hat_C,max_Ts_C,time_over_limit_s,mean_sop_us,max_sop_us,mean_link_us,max_link_us
+HARD,839.900,0.000,0,1350.237,56.100,51.110,0.000,1698.241,1839.000,960.567,965.000
+SOFT,839.900,0.000,0,1350.237,56.100,51.110,0.000,1698.241,1839.000,960.567,965.000

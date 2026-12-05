@@ -1,0 +1,14 @@
+../Core/Src/app.c:47:13:dwt_enable	4	static
+../Core/Src/app.c:55:13:uart2_write_str	24	static
+../Core/Src/app.c:65:13:fmt_fixed	64	static
+../Core/Src/app.c:131:13:pwm_set_duty	16	static
+../Core/Src/app.c:141:13:leds_update	16	static
+../Core/Src/app.c:157:14:read_load_current	16	static
+../Core/Src/app.c:174:20:mode_name	4	static
+../Core/Src/app.c:187:13:print_banner	272	static
+../Core/Src/app.c:206:13:print_csv_header	8	static
+../Core/Src/app.c:211:13:print_csv_row	352	static
+../Core/Src/app.c:240:13:enter_fault	168	static
+../Core/Src/app.c:256:13:start_test_sequence	152	static
+../Core/Src/app.c:296:6:app_init	16	static
+../Core/Src/app.c:322:6:app_loop	232	static
